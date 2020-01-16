@@ -13,6 +13,7 @@ Access patterns in Dynamo DB:
 * Get all happiness events for a given user
 
 Happiness Events Table:
+
 `UserID` / `time` forms a composite key
 
 `time` acts as a natural sort key
