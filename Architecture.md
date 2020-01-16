@@ -1,0 +1,1 @@
+![high level architecture diagram](docs/grapeful-high-level.png)
