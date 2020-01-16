@@ -14,5 +14,7 @@ Access patterns in Dynamo DB:
 
 Happiness Events Table:
 `UserID` / `time` forms a composite key
+
 `time` acts as a natural sort key
+
 `notes` is any additional notes the user inputted
